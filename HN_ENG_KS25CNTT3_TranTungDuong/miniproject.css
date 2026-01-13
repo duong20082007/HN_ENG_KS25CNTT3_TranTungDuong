@@ -1,0 +1,24 @@
+.nhakhoa {
+    font-family: cursive;
+}
+.header {
+    color: #92400e;
+    text-align: center;
+    background-color: #fde68a;
+}
+.chucnang {
+    text-align: center;
+    cursor: pointer;
+    background-color: #fed7aa;
+}
+.tieude {
+    color: #92400e;
+}
+.footer {
+    background-color: #78350f;
+    color: #fff7ed;
+    text-align: center;
+}
+.anh {
+    text-align: center;
+}
